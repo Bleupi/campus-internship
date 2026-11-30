@@ -30,7 +30,7 @@ jobs:
 
       # No module cache: restoring it would take about as long as the build,
       # and a cache shared across PRs is one more thing to trust.
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: .github/tools/go.mod
           cache: false
@@ -58,7 +58,7 @@ jobs:
         # and the action's Dependabot updates bring new zizmor releases.
         # Results go to annotations, not code scanning, which needs a write
         # permission. Online audits use the job's read-only token.
-        uses: zizmorcore/zizmor-action@cc914d7f3750a2d13d75c7f184a1060aa0e9d482 # v0.6.4
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.9.2
         with:
           advanced-security: false
           annotations: true
@@ -114,7 +114,7 @@ jobs:
 
       # Also installs Node.js; supersedes pnpm/action-setup for pnpm v11+
       # (packageManager field).
-      - uses: pnpm/setup@703c52620218391530e48b9e8870d5c0082e1b9b # v2.1.0
+      - uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
         with:
           runtime: node@24
           cache: true
